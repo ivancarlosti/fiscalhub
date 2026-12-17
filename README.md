@@ -86,7 +86,7 @@ Three auth modes configurable via environment variable:
 | `keycloak` | OpenID Connect SSO via Keycloak with optional email restriction |
 
 ### 🐳 Docker-Ready
-- **Lightweight Image** — Based on `php:8.5-fpm-alpine` (slim Alpine base).
+- **Lightweight Image** — Based on `php:8.6.0-fpm-alpine` (slim Alpine base).
 - **Multi-Arch** — Automatic builds for `linux/amd64` and `linux/arm64` via GitHub Actions.
 - **Non-Root** — Container runs as unprivileged `phpuser` (UID 1000).
 - **Reverse Proxy Ready** — Configurable `PORT` and `DOMAIN` environment variables for seamless integration behind Nginx, Traefik, Caddy, or any reverse proxy.
@@ -162,7 +162,7 @@ fiscalhub/
 │       ├── keepalive.yml         # Weekly keepalive commit
 │       ├── semantic-release.yml  # Version, tag and GitHub Release
 │       └── update-readme.yml     # Daily README badge/footer sync
-├── Dockerfile                    # PHP 8.5 FPM + nginx image
+├── Dockerfile                    # PHP 8.6 FPM + nginx image
 ├── .dockerignore                 # Exclude secrets and dev files from image
 ├── .gitignore                    # Keep local .env and other artifacts out of git
 ├── LICENSE                       # MIT License
@@ -378,7 +378,7 @@ server {
 
 | Component | Technology |
 |-----------|-----------|
-| Runtime | PHP 8.5 (FPM, Alpine) |
+| Runtime | PHP 8.6 (FPM, Alpine) |
 | Frontend | Vanilla HTML5, CSS3, JavaScript (ES6+) |
 | PDF Generation | pdfmake 0.2.10 |
 | Barcode Scanner | Quagga2 1.8.3 |
