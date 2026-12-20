@@ -1,7 +1,10 @@
-FROM php:8.6.0-fpm-alpine
+FROM php:8.6.1-fpm-alpine
 
-# Install nginx (Alpine package)
-RUN apk add --no-cache nginx
+# Install nginx and the mbstring extension (with its oniguruma runtime library)
+RUN apk add --no-cache nginx oniguruma \
+    && apk add --no-cache --virtual .build-deps $PHPIZE_DEPS oniguruma-dev \
+    && docker-php-ext-install mbstring \
+    && apk del .build-deps
 
 # Create non-root user for both nginx and php-fpm
 RUN adduser -D -u 1000 -h /app phpuser
