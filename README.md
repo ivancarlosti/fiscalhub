@@ -5,16 +5,7 @@
 Fiscal Hub is a modern, progressive web application for generating and visualizing Brazilian electronic invoice documents (DANFE — Documento Auxiliar da Nota Fiscal Eletrônica). It also provides CNPJ lookups, offline XML-to-PDF generation, online API lookup by access key, camera barcode scanning, and a comprehensive municipal NF-e consultation directory — all packaged in a lightweight Docker container.
 
 <!-- buttons -->
-[![Stars](https://img.shields.io/github/stars/ivancarlosti/fiscalhub?label=⭐%20Stars&color=gold&style=flat)](https://github.com/ivancarlosti/fiscalhub/stargazers)
-[![Watchers](https://img.shields.io/github/watchers/ivancarlosti/fiscalhub?label=Watchers&style=flat&color=red)](https://github.com/sponsors/ivancarlosti)
-[![Forks](https://img.shields.io/github/forks/ivancarlosti/fiscalhub?label=Forks&style=flat&color=ff69b4)](https://github.com/sponsors/ivancarlosti)
-[![Downloads](https://img.shields.io/github/downloads/ivancarlosti/fiscalhub/total?label=Downloads&color=success)](https://github.com/ivancarlosti/fiscalhub/releases)
-[![GitHub commit activity](https://img.shields.io/github/commit-activity/m/ivancarlosti/fiscalhub?label=Activity)](https://github.com/ivancarlosti/fiscalhub/pulse)
-[![GitHub Issues](https://img.shields.io/github/issues/ivancarlosti/fiscalhub?label=Issues&color=orange)](https://github.com/ivancarlosti/fiscalhub/issues)  
-[![License](https://img.shields.io/github/license/ivancarlosti/fiscalhub?label=License)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/ivancarlosti/fiscalhub?label=Last%20Commit)](https://github.com/ivancarlosti/fiscalhub/commits)
-[![Security](https://img.shields.io/badge/Security-View%20Here-purple)](https://github.com/ivancarlosti/fiscalhub/security)
-[![Code of Conduct](https://img.shields.io/badge/Code%20of%20Conduct-2.1-4baaaa)](https://github.com/ivancarlosti/fiscalhub?tab=coc-ov-file)
+
 <!-- endbuttons -->
 
 ---
